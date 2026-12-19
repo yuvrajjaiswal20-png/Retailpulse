@@ -1,0 +1,8 @@
+check,passed
+no nulls in key columns,True
+quantity > 0,True
+unit_price > 0,True
+"discount within [0, 1]",True
+revenue >= 0,True
+no future-dated orders,True
+no duplicate order lines,True

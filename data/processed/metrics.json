@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-20T02:00:26",
+  "seed": 42,
+  "libraries": {
+    "prophet": false,
+    "xgboost": false,
+    "shap": false,
+    "mlflow": false
+  },
+  "data": {
+    "date_start": "2023-01-01",
+    "date_end": "2024-12-31",
+    "customers": 3679,
+    "orders": 67534,
+    "products": 34,
+    "total_revenue": 107460863.785,
+    "cleaning": {
+      "rows_raw": 149745,
+      "invalid_dates_removed": 0,
+      "duplicates_removed": 580,
+      "missing_customer_removed": 1497,
+      "returns_removed": 744,
+      "bad_price_removed": 0,
+      "rows_clean": 146924
+    },
+    "quality_checks_passed": 7,
+    "quality_checks_total": 7
+  },
+  "segmentation": {
+    "k_chosen": 8,
+    "silhouette_by_k": {
+      "6": 0.33691678984280793,
+      "7": 0.3267854181213764,
+      "8": 0.34872202191191004
+    },
+    "silhouette": 0.34872202191191004,
+    "dbscan_clusters": 2,
+    "dbscan_noise_share": 0.007882576787170427
+  },
+  "forecast_total_units_30d_rolling": {
+    "seasonal_naive": {
+      "mape": 18.964745236047573,
+      "weekly_mape": 12.954248799106509,
+      "wape": 18.225440408387183,
+      "rmse": 98.86736745857532
+    },
+    "harmonic_ridge": {
+      "mape": 12.137497269806689,
+      "weekly_mape": 9.765796130754383,
+      "wape": 12.782856662221931,
+      "rmse": 67.45191017614381
+    },
+    "ensemble": {
+      "mape": 12.137497269806689,
+      "weekly_mape": 9.765796130754383,
+      "wape": 12.782856662221931,
+      "rmse": 67.45191017614381
+    },
+    "n_origins": 6
+  },
+  "forecast_total_units_30d_last_window": {
+    "seasonal_naive": {
+      "mape": 15.649044843283303,
+      "weekly_mape": 9.539685194114348,
+      "wape": 15.678938865742708,
+      "rmse": 76.15291633723994
+    },
+    "harmonic_ridge": {
+      "mape": 13.131776697311013,
+      "weekly_mape": 8.683782848570878,
+      "wape": 14.232404616670852,
+      "rmse": 71.77656303000067
+    },
+    "ensemble": {
+      "mape": 13.131776697311013,
+      "weekly_mape": 8.683782848570878,
+      "wape": 14.232404616670852,
+      "rmse": 71.77656303000067
+    }
+  },
+  "forecast_products_30d_holdout": {
+    "portfolio_wape_ensemble": 36.83367287540363,
+    "portfolio_wape_seasonal_naive": 48.1421647819063
+  },
+  "churn": {
+    "baseline_logreg": {
+      "auc_roc": 0.8239915684583693,
+      "precision_at_top20": 0.41379310344827586,
+      "lift_at_top20": 2.8620689655172415,
+      "f1_at_top20_flagged": 0.48
+    },
+    "hist_gradient_boosting": {
+      "auc_roc": 0.8438009006419469,
+      "precision_at_top20": 0.4224137931034483,
+      "lift_at_top20": 2.921695402298851,
+      "f1_at_top20_flagged": 0.49
+    },
+    "n_train": 1741,
+    "n_test": 581,
+    "churn_rate": 0.1442721791559001,
+    "importance_method": "permutation"
+  },
+  "inventory": {
+    "reorder_now": 1,
+    "reorder_soon": 1,
+    "overstock": 12,
+    "stockout_risk": 0
+  },
+  "drift_baseline": {
+    "features_drifted": 1,
+    "retrain_recommended": false
+  },
+  "runtime_seconds": 6.3
+}

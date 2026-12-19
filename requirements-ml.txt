@@ -1,0 +1,14 @@
+# Optional extras. The pipeline auto-detects these and uses them when present:
+#   prophet  -> added to the forecasting ensemble
+#   xgboost  -> replaces sklearn HistGradientBoosting for churn
+#   shap     -> SHAP feature importance (else permutation importance)
+#   mlflow   -> experiment tracking in ./mlruns
+-r requirements.txt
+prophet>=1.1.5
+xgboost>=2.0
+shap>=0.45
+mlflow>=2.12
+evidently==0.4.40   # only needed for scripts/evidently_report.py
+pytest>=8.0
+ruff>=0.4
+black>=24.0

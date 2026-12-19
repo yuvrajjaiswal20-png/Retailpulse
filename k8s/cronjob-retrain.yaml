@@ -1,0 +1,17 @@
+# Nightly drift check; retrains only when drift thresholds are exceeded.
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: retailpulse-drift-check
+spec:
+  schedule: "0 2 * * *"
+  concurrencyPolicy: Forbid
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          restartPolicy: OnFailure
+          containers:
+            - name: retrain
+              image: ghcr.io/YOUR_GITHUB_USER/retailpulse:latest
+              command: ["python", "-m", "src.retrain"]

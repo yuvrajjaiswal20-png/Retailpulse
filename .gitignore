@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+mlruns/
+data/raw/
+*.log
+.DS_Store
+# Small processed artifacts and the trained model ARE committed so the live demo loads instantly.

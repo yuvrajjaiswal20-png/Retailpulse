@@ -1,0 +1,9 @@
+# Runtime dependencies - enough to run the dashboard AND the batch pipeline.
+# (Streamlit Community Cloud installs only this file.)
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.3
+scipy>=1.11
+joblib>=1.3
+streamlit>=1.35
+plotly>=5.20

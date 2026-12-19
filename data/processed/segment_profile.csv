@@ -1,0 +1,9 @@
+segment,customers,avg_recency_days,avg_orders,avg_spend,total_revenue,customer_share_pct,revenue_share_pct,recommended_action
+Champions,660,10.9,49.8,79820.1,52681283.0,17.9,49.0,Reward with early access and loyalty perks; ask for referrals.
+Loyal Customers,621,58.2,22.9,37269.9,23144596.8,16.9,21.5,Upsell premium products; enrol in the loyalty programme.
+Needs Attention,620,439.2,12.6,20753.9,12867424.3,16.9,12.0,Time-limited offers and reminders based on past purchases.
+Potential Loyalists,416,6.3,16.9,25655.5,10672693.8,11.3,9.9,Offer membership and cross-sell to raise purchase frequency.
+Potential Loyalists #2,454,48.5,7.3,11054.8,5018884.7,12.3,4.7,Offer membership and cross-sell to raise purchase frequency.
+Hibernating,503,540.3,3.2,4771.8,2400200.5,13.7,2.2,Low-cost reactivation campaign; otherwise reduce marketing spend.
+Potential Loyalists #3,232,26.3,2.1,2640.7,612634.9,6.3,0.6,Offer membership and cross-sell to raise purchase frequency.
+Hibernating #2,173,468.9,1.2,365.0,63145.7,4.7,0.1,Low-cost reactivation campaign; otherwise reduce marketing spend.
