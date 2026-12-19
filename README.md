@@ -2,7 +2,7 @@
 
 End-to-end data science project for retail: **demand forecasting, customer segmentation, churn prediction and inventory optimisation**, served through an interactive Streamlit dashboard with drift monitoring and a retraining trigger.
 
-> **Live demo:** _add your Streamlit Cloud / Hugging Face URL here_ &nbsp;|&nbsp; **Demo video:** _add link_ &nbsp;|&nbsp; **Report:** _add link_
+> **Live demo:** https://retailpulse-lafdcn2kfdv9ycystwbtu5.streamlit.app/ &nbsp;|&nbsp; **Demo video:** _add link_ &nbsp;|&nbsp; **Report:** _add link_
 
 ![dashboard](reports/screenshots/overview.png)  <!-- replace with a real screenshot -->
 
